@@ -17,3 +17,7 @@ When you have selected all the monsters you wish to import. Simply hit the gener
 **Single Monster Import**
 ---
 If you have a single monster you wish to import from d&d beyond, you can hit the up arrow next to the generate button and enter the monster url from d&d beyond in that box. When you hit the add button it will show up in the import list to be imported alongside any monsters you searched for. 
+
+## Importing to Alchemy
+
+When you are finished exporting the monster json file, you can open the Alchemy desktop app and go to one of your created universes. You can then go to the NPC tab and import the `.json` file created in the D&D Beyond Alchemy Tools app. Note: this feature may require a subscription to use. 
